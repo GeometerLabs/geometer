@@ -45,7 +45,7 @@ computer needs, how to check a download, and how to upgrade, roll back or uninst
 
 ## Feedback
 
-Please [open an issue](https://github.com/GeometerLabs/geometer/issues/new/choose): a bug,
+Please [open an issue](https://github.com/GeometerLabs/geometer/issues/new/choose) and choose the product Agents: a bug,
 an install problem, a project where Geometer missed something, or a question. Say which
 version, platform and project you used. Don't paste secrets, customer data or private code
 you can't share; describe it instead.
@@ -55,5 +55,5 @@ Security problems: please report them privately through
 
 ## Terms
 
-Geometer's binaries are free to use under the [alpha terms](TERMS.md). Each download
+Geometer's binaries are free to use under the [alpha terms](../TERMS.md). Each download
 includes the licences and notices of the open-source components it contains.
