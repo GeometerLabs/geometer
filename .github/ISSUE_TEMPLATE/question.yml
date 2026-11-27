@@ -2,6 +2,15 @@ name: Question or idea
 description: Ask how something works, or suggest a change.
 labels: [question]
 body:
+  - type: dropdown
+    id: product
+    attributes:
+      label: Product
+      description: Which Geometer product this is about. (One list of products for every public repository; a new product adds a line here.)
+      options: [Agents, Trust]
+      default: 0
+    validations:
+      required: true
   - type: textarea
     id: question
     attributes:

@@ -3,6 +3,15 @@ description: Geometer would not install, open or start, or Docker setup failed.
 labels: [install]
 body:
   - type: dropdown
+    id: product
+    attributes:
+      label: Product
+      description: Which Geometer product this is about. (One list of products for every public repository; a new product adds a line here.)
+      options: [Agents, Trust]
+      default: 0
+    validations:
+      required: true
+  - type: dropdown
     id: how
     attributes:
       label: How you installed it

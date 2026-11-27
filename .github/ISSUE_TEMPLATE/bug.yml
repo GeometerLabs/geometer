@@ -2,6 +2,15 @@ name: Something went wrong
 description: Geometer stopped, showed an error, or did something you didn't expect.
 labels: [bug]
 body:
+  - type: dropdown
+    id: product
+    attributes:
+      label: Product
+      description: Which Geometer product this is about. (One list of products for every public repository; a new product adds a line here.)
+      options: [Agents, Trust]
+      default: 0
+    validations:
+      required: true
   - type: markdown
     attributes:
       value: Thank you. Please don't paste secrets, customer data or code you can't share; describe it instead.

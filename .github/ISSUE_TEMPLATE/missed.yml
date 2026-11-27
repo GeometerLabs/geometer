@@ -2,6 +2,15 @@ name: Geometer missed something
 description: A problem your agent has that Geometer didn't find, or a finding you think is wrong.
 labels: [finding-quality]
 body:
+  - type: dropdown
+    id: product
+    attributes:
+      label: Product
+      description: Which Geometer product this is about. (One list of products for every public repository; a new product adds a line here.)
+      options: [Agents, Trust]
+      default: 0
+    validations:
+      required: true
   - type: input
     id: version
     attributes:
