@@ -7,7 +7,7 @@ body:
     attributes:
       label: Product
       description: Which Geometer product this is about. (One list of products for every public repository; a new product adds a line here.)
-      options: [Agents, Trust]
+      options: [Agents, Memory, Trust, Commerce, Markets, Quantum]
       default: 0
     validations:
       required: true

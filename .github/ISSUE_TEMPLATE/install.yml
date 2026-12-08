@@ -7,7 +7,7 @@ body:
     attributes:
       label: Product
       description: Which Geometer product this is about. (One list of products for every public repository; a new product adds a line here.)
-      options: [Agents, Trust]
+      options: [Agents, Memory, Trust, Commerce, Markets, Quantum]
       default: 0
     validations:
       required: true
@@ -15,7 +15,7 @@ body:
     id: how
     attributes:
       label: How you installed it
-      options: [macOS app (.dmg), install.sh one-liner, tarball by hand, Docker image]
+      options: [macOS app (.dmg), Windows installer (.exe), install.sh one-liner, Offline Python wheel (.whl), tarball by hand, Docker image]
     validations:
       required: true
   - type: input

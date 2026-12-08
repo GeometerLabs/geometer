@@ -7,7 +7,11 @@ Geometer's **downloads, release notes and issue tracker**. Each Geometer product
 | Product | Folder | What is in it |
 | --- | --- | --- |
 | Geometer Agents | [`agents/`](agents/) | The Mac app, the `geo` terminal command and the Docker image for CI. [What it does, first steps](agents/README.md), and [release notes](agents/releases/). |
+| Geometer Memory | [`memory/`](memory/) | The `geometer-memory` binary, desktop launchers and the offline `memory-verify` checker. Nothing is published yet. |
 | Geometer Trust | [`trust/`](trust/) | The npm package `@geometer/trust` and the `trust-verify` binaries. Nothing is published yet. |
+| Geometer Commerce | [`commerce/`](commerce/) | The `geometer-commerce` binary and the offline `commerce-verify` and `commerce-lint` checkers. Nothing is published yet. |
+| Geometer Markets | [`markets/`](markets/) | The `geometer-markets` Order Guard binary, offline Python platform wheels (`geometer_markets-*.whl`) and `markets-verify`. Nothing is published yet. |
+| Geometer Quantum | [`quantum/`](quantum/) | The `geometer-quantum` binary, `quantum-scan`, `quantum-verify` and air-gapped bundles. Nothing is published yet. |
 
 Adding a product means adding a folder here and a row to this table (and to the matching table in geometer-verify).
 
