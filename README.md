@@ -15,9 +15,9 @@ Geometer's **downloads, release notes and issue tracker**. Each Geometer product
 
 Adding a product means adding a folder here and a row to this table (and to the matching table in geometer-verify).
 
-Files you download are attached to each [GitHub release](https://github.com/GeometerLabs/geometer/releases), not stored in these folders. Release tags of Geometer Agents look like `v0.1.0-alpha.3`.
+Files you download are attached to each [GitHub release](https://github.com/GeometerLabs/geometer/releases), not stored in these folders. Release tags of Geometer Agents look like `v0.1.0`. The current release is 0.1.0. Earlier alpha releases stay on the [releases page](https://github.com/GeometerLabs/geometer/releases) for reference.
 
-> **Geometer Agents is an alpha.** It works on our sample projects and has not yet been used by people outside the team. Expect rough edges, and please [tell us what goes wrong](#feedback).
+Found something that went wrong? Please [tell us](#feedback).
 
 ## Feedback
 
@@ -27,4 +27,4 @@ Security problems: please report them privately through [GitHub's private vulner
 
 ## Terms
 
-Geometer's binaries are free to use under the [alpha terms](TERMS.md). Each download includes the licences and notices of the open-source components it contains.
+Geometer's programs are used under the [Geometer terms, Version 1.0](TERMS.md). Each download includes the licences and notices of the open-source components it contains.

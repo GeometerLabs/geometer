@@ -2,18 +2,21 @@
 
 This folder is the Geometer Agents part of the [Geometer releases repository](../README.md). Release notes are in [`releases/`](releases/), one file per version.
 
-**Earn your agents the right to act.** Geometer runs your AI agent against things going
+**Let your agents act, within limits you set.** Geometer runs your AI agent against things going
 wrong on purpose (a lost reply, a request cut short, a service that crashes), finds where
 it breaks your business rules, replays the problem exactly, checks your fix, and keeps the
-check so CI runs it from then on. The evidence it gathers is what lets a person grant the
+check so CI runs it from then on. The evidence it gathers is what lets a person give the
 agent more authority, one action at a time.
 
 This repository holds Geometer's **downloads, release notes and issue tracker**. The
 product's source is not public. The [verifier and the evidence and contract schemas](https://github.com/GeometerLabs/geometer-verify)
 are open source under Apache-2.0, so anyone can check Geometer's records without trusting us.
 
-> **This is an alpha.** It works on our sample projects and has not yet been used by people
-> outside the team. Expect rough edges, and please [tell us what goes wrong](#feedback).
+## Latest release
+
+[Geometer Agents 0.1.0](releases/0.1.0.md) is the current release. Earlier alpha releases stay on the
+[releases page](https://github.com/GeometerLabs/geometer/releases) for reference. If something goes
+wrong, please [tell us](#feedback).
 
 ## What it does on your computer
 
@@ -28,6 +31,10 @@ are open source under Apache-2.0, so anyone can check Geometer's records without
   network activity it can see, for anyone who wants to check.
 
 ## Install
+
+```sh
+curl -fsSL https://geometer.dev/install.sh | sh
+```
 
 The Mac app, the terminal command for macOS and Linux, and the Docker image for Linux CI are on the
 [latest release](https://github.com/GeometerLabs/geometer/releases/latest). How to install each, what your
@@ -55,5 +62,5 @@ Security problems: please report them privately through
 
 ## Terms
 
-Geometer's binaries are free to use under the [alpha terms](../TERMS.md). Each download
+Geometer's binaries are free to use under the [Geometer terms, Version 1.0](../TERMS.md). Each download
 includes the licences and notices of the open-source components it contains.
