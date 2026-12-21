@@ -1,3 +1,8 @@
+> **Status: Superseded / Consolidated (Geometer 2.0 Revamp — 21 Dec 2026)**
+> This repository is retained intact pending post-release archival verification; historical release notes and folders have not been deleted.
+> **Replaced by:** GitHub Releases on [`geometer`](https://github.com/GeometerLabs/geometer) and the unified download table in [`public-web`](https://github.com/GeometerLabs/public-web) / [`geometer-docs`](https://github.com/GeometerLabs/geometer-docs).
+> See **[REVAMP_MIGRATION.md](REVAMP_MIGRATION.md)** for the full destination map, salvage baseline, and pre-archival recovery checklist.
+
 # Geometer
 
 Geometer's **downloads, release notes and issue tracker**. Each Geometer product has its own folder here, with its own README and release notes. The product's source is not public; the verifiers and the record formats are open source under Apache-2.0 in [geometer-verify](https://github.com/GeometerLabs/geometer-verify), so anyone can check what a Geometer product produced without trusting us.
