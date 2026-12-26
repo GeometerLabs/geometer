@@ -1,26 +1,19 @@
-> **Status: Superseded / Consolidated (Geometer 2.0 Revamp — 21 Dec 2026)**
-> This repository is retained intact pending post-release archival verification; historical release notes and folders have not been deleted.
-> **Replaced by:** GitHub Releases on [`geometer`](https://github.com/GeometerLabs/geometer) and the unified download table in [`public-web`](https://github.com/GeometerLabs/public-web) / [`geometer-docs`](https://github.com/GeometerLabs/geometer-docs).
-> See **[REVAMP_MIGRATION.md](REVAMP_MIGRATION.md)** for the full destination map, salvage baseline, and pre-archival recovery checklist.
-
 # Geometer
 
-Geometer's **downloads, release notes and issue tracker**. Each Geometer product has its own folder here, with its own README and release notes. The product's source is not public; the verifiers and the record formats are open source under Apache-2.0 in [geometer-verify](https://github.com/GeometerLabs/geometer-verify), so anyone can check what a Geometer product produced without trusting us.
+This is where you find Geometer's **downloads, release notes and issue tracker**. Each product has its own folder here, with a README and its release notes. The files that you download are attached to each [GitHub release](https://github.com/GeometerLabs/geometer/releases), not stored in the folders.
 
 ## Products
 
-| Product | Folder | What is in it |
-| --- | --- | --- |
-| Geometer Agents | [`agents/`](agents/) | The Mac app, the `geo` terminal command and the Docker image for CI. [What it does, first steps](agents/README.md), and [release notes](agents/releases/). |
-| Geometer Memory | [`memory/`](memory/) | The `geometer-memory` binary, desktop launchers and the offline `memory-verify` checker. Nothing is published yet. |
-| Geometer Trust | [`trust/`](trust/) | The npm package `@geometer/trust` and the `trust-verify` binaries. Nothing is published yet. |
-| Geometer Commerce | [`commerce/`](commerce/) | The `geometer-commerce` binary and the offline `commerce-verify` and `commerce-lint` checkers. Nothing is published yet. |
-| Geometer Markets | [`markets/`](markets/) | The `geometer-markets` Order Guard binary, offline Python platform wheels (`geometer_markets-*.whl`) and `markets-verify`. Nothing is published yet. |
-| Geometer Quantum | [`quantum/`](quantum/) | The `geometer-quantum` binary, `quantum-scan`, `quantum-verify` and air-gapped bundles. Nothing is published yet. |
+| Product | Folder | Newest release | What is in it |
+| --- | --- | --- | --- |
+| Geometer Agents | [`agents/`](agents/) | [`v0.2.2`](https://github.com/GeometerLabs/geometer/releases/tag/v0.2.2) | The `geo` command with Geometer Studio, `geo-guard` and `geo-verify`. |
+| Geometer Memory | [`memory/`](memory/) | [`memory-v0.1.0`](https://github.com/GeometerLabs/geometer/releases/tag/memory-v0.1.0) | The `geometer-memory` program and the offline `memory-verify` checker. |
+| Geometer Trust | [`trust/`](trust/) | [`trust-v0.1.0`](https://github.com/GeometerLabs/geometer/releases/tag/trust-v0.1.0) | The Trust package and the `trust-verify` checker. |
+| Geometer Commerce | [`commerce/`](commerce/) | [`commerce-v0.1.0`](https://github.com/GeometerLabs/geometer/releases/tag/commerce-v0.1.0) | The `geometer-commerce` program and the offline `commerce-verify` and `commerce-lint` checkers. |
+| Geometer Markets | [`markets/`](markets/) | [`markets-v0.1.0`](https://github.com/GeometerLabs/geometer/releases/tag/markets-v0.1.0) | The `geometer-markets` program, the Python package and `markets-verify`. |
+| Geometer Quantum | [`quantum/`](quantum/) | [`quantum-v0.1.0`](https://github.com/GeometerLabs/geometer/releases/tag/quantum-v0.1.0) | The `geometer-quantum` program, `quantum-scan` and `quantum-verify`. |
 
-Adding a product means adding a folder here and a row to this table (and to the matching table in geometer-verify).
-
-Files you download are attached to each [GitHub release](https://github.com/GeometerLabs/geometer/releases), not stored in these folders. Release tags of Geometer Agents look like `v0.1.0`. The current release is 0.1.0. Earlier alpha releases stay on the [releases page](https://github.com/GeometerLabs/geometer/releases) for reference.
+The source of the open parts is in other repositories: the `geo` command, Guard and the checker in [`geometer-core`](https://github.com/GeometerLabs/geometer-core), the packages for developers in [`geometer-sdk`](https://github.com/GeometerLabs/geometer-sdk), GeometerDB in [`geometer-memory`](https://github.com/GeometerLabs/geometer-memory), and the agent templates in [`geometer-packs`](https://github.com/GeometerLabs/geometer-packs). They are under Apache-2.0.
 
 Found something that went wrong? Please [tell us](#feedback).
 
@@ -32,4 +25,4 @@ Security problems: please report them privately through [GitHub's private vulner
 
 ## Terms
 
-Geometer's programs are used under the [Geometer terms, Version 1.0](TERMS.md). Each download includes the licences and notices of the open-source components it contains.
+`geo`, `geo-guard` and `geo-verify` are open source under the Apache License, Version 2.0, from release 0.2.2. The other programs, the container images and the earlier releases are used under the [Geometer terms, Version 1.0](TERMS.md). Each download includes the licences and notices of the open-source parts in it.

@@ -19,7 +19,7 @@ body:
     attributes:
       label: Version
       description: From `geo --version`, or Geometer → About in the app.
-      placeholder: 0.1.0
+      placeholder: 0.2.2
     validations:
       required: true
   - type: dropdown
