@@ -39,4 +39,4 @@ Security problems: please report them privately through [GitHub's private vulner
 
 ## Terms
 
-`geo`, `geo-guard` and `geo-verify` are open source under the Apache License, Version 2.0, from release 0.2.2. The source is at [GeometerLabs/geometer-core](https://github.com/GeometerLabs/geometer-core). Earlier releases and the container images are used under the [Geometer terms, Version 1.0](../TERMS.md).
+`geo`, `geo-guard` and `geo-verify` are open source under the Apache License, Version 2.0, from release 0.2.2. The source is at [GeometerLabs/geometer-core](https://github.com/GeometerLabs/geometer-core). Their container images are under the same licence from 0.2.3. Earlier releases and images are used under the [Geometer terms, Version 1.0](../TERMS.md).

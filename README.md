@@ -6,7 +6,7 @@ This is where you find Geometer's **downloads, release notes and issue tracker**
 
 | Product | Folder | Newest release | What is in it |
 | --- | --- | --- | --- |
-| Geometer Agents | [`agents/`](agents/) | [`v0.2.2`](https://github.com/GeometerLabs/geometer/releases/tag/v0.2.2) | The `geo` command with Geometer Studio, `geo-guard` and `geo-verify`. |
+| Geometer Agents | [`agents/`](agents/) | [`v0.2.3`](https://github.com/GeometerLabs/geometer/releases/tag/v0.2.3) | The `geo` command with Geometer Studio, `geo-guard` and `geo-verify`. |
 | Geometer Memory | [`memory/`](memory/) | [`memory-v0.1.0`](https://github.com/GeometerLabs/geometer/releases/tag/memory-v0.1.0) | The `geometer-memory` program and the offline `memory-verify` checker. |
 | Geometer Trust | [`trust/`](trust/) | [`trust-v0.1.0`](https://github.com/GeometerLabs/geometer/releases/tag/trust-v0.1.0) | The Trust package and the `trust-verify` checker. |
 | Geometer Commerce | [`commerce/`](commerce/) | [`commerce-v0.1.0`](https://github.com/GeometerLabs/geometer/releases/tag/commerce-v0.1.0) | The `geometer-commerce` program and the offline `commerce-verify` and `commerce-lint` checkers. |
@@ -25,4 +25,4 @@ Security problems: please report them privately through [GitHub's private vulner
 
 ## Terms
 
-`geo`, `geo-guard` and `geo-verify` are open source under the Apache License, Version 2.0, from release 0.2.2. The other programs, the container images and the earlier releases are used under the [Geometer terms, Version 1.0](TERMS.md). Each download includes the licences and notices of the open-source parts in it.
+`geo`, `geo-guard` and `geo-verify` are open source under the Apache License, Version 2.0, from release 0.2.2, and so are their container images from 0.2.3. The other programs and the earlier releases are used under the [Geometer terms, Version 1.0](TERMS.md). Each download includes the licences and notices of the open-source parts in it.
