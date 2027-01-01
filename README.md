@@ -9,7 +9,7 @@ This is where you find Geometer's **downloads, release notes and issue tracker**
 | Geometer Agents | [`agents/`](agents/) | [`v0.3.0`](https://github.com/GeometerLabs/geometer/releases/tag/v0.3.0) | The `geo` command with Geometer Studio, `geo-guard` and `geo-verify`. |
 | Geometer Memory | [`memory/`](memory/) | [`memory-v0.1.0`](https://github.com/GeometerLabs/geometer/releases/tag/memory-v0.1.0) | The `geometer-memory` program and the offline `memory-verify` checker. |
 | Geometer Trust | [`trust/`](trust/) | [`trust-v0.1.0`](https://github.com/GeometerLabs/geometer/releases/tag/trust-v0.1.0) | The Trust package and the `trust-verify` checker. |
-| Geometer Commerce | [`commerce/`](commerce/) | [`commerce-v0.1.0`](https://github.com/GeometerLabs/geometer/releases/tag/commerce-v0.1.0) | The `geometer-commerce` program and the offline `commerce-verify` and `commerce-lint` checkers. |
+| Geometer Commerce | [`commerce/`](commerce/) | No download now | Version 0.1.0 is withdrawn. To hear about the next version, write to hello@geometer.dev |
 | Geometer Markets | [`markets/`](markets/) | [`markets-v0.1.0`](https://github.com/GeometerLabs/geometer/releases/tag/markets-v0.1.0) | The `geometer-markets` program, the Python package and `markets-verify`. |
 | Geometer Quantum | [`quantum/`](quantum/) | [`quantum-v0.1.0`](https://github.com/GeometerLabs/geometer/releases/tag/quantum-v0.1.0) | The `geometer-quantum` program, `quantum-scan` and `quantum-verify`. |
 
